@@ -1,0 +1,18 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+openai = "*"
+langchain = "*"
+streamlit = "*"
+langchain-groq = "*"
+langchain-community = "*"
+python-dotenv = "*"
+langchain-classic = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
